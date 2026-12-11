@@ -8,8 +8,8 @@
 
 <p>
   <a href="mailto:kabirmota1234@gmail.com"><img src="https://img.shields.io/badge/Email-kabirmota1234%40gmail.com-0b1020?style=for-the-badge&logo=gmail&logoColor=5EEAD4&labelColor=0b1020" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/kabir-mota"><img src="https://img.shields.io/badge/LinkedIn-kabir--mota-0b1020?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=0b1020" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/kabirmota"><img src="https://img.shields.io/badge/LeetCode-300%2B_solved-0b1020?style=for-the-badge&logo=leetcode&logoColor=FBBF24&labelColor=0b1020" alt="LeetCode"/></a>
+  <a href="https://www.linkedin.com/in/kabir-mota-288a49252"><img src="https://img.shields.io/badge/LinkedIn-kabir--mota-0b1020?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=0b1020" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/22IT078_kabir0809/"><img src="https://img.shields.io/badge/LeetCode-300%2B_solved-0b1020?style=for-the-badge&logo=leetcode&logoColor=FBBF24&labelColor=0b1020" alt="LeetCode"/></a>
   <a href="https://github.com/Kabir0809/Resume/blob/main/Kabir_Mota_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0b1020?style=for-the-badge&logo=readdotcv&logoColor=C084FC&labelColor=0b1020" alt="Resume"/></a>
 </p>
 
@@ -265,7 +265,7 @@ Reusable **Claude Code / Codex skills** that let coding agents onboard customers
 
 Open to conversations about **agentic AI**, **LLM products**, **climate tech** and **full-stack engineering**.
 
-<a href="https://www.linkedin.com/in/kabir-mota"><img src="https://img.shields.io/badge/Say_hi_on_LinkedIn-60A5FA?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/kabir-mota-288a49252"><img src="https://img.shields.io/badge/Say_hi_on_LinkedIn-60A5FA?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:kabirmota1234@gmail.com"><img src="https://img.shields.io/badge/Drop_an_email-5EEAD4?style=for-the-badge&logo=gmail&logoColor=0b1020"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5EEAD4,50:60A5FA,100:C084FC&height=110&section=footer" width="100%"/>
