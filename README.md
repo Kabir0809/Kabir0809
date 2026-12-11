@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Kabir Mota — Full-Stack & AI Engineer" width="100%"/>
 
 <a href="https://github.com/Kabir0809">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=Building+agentic+AI+that+ships+to+production;LLMs+%E2%80%A2+RAG+%E2%80%A2+Multi-agent+workflows+%E2%80%A2+MCP;Document+AI%3A+PDFs+and+invoices+%E2%86%92+clean+structured+data;Full-stack%3A+Next.js+%E2%80%A2+Node+%E2%80%A2+Python+%E2%80%A2+AWS;%F0%9F%A5%87+Gold+Medalist+%E2%80%A2+Rank+1+%E2%80%A2+B.Tech+IT%2C+CHARUSAT" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=Building+agentic+AI+that+ships+to+production;LLMs+%E2%80%A2+RAG+%E2%80%A2+Multi-agent+workflows+%E2%80%A2+MCP;Document+AI%3A+PDFs+and+invoices+%E2%86%92+clean+structured+data;Full-stack%3A+Next.js+%E2%80%A2+Node+%E2%80%A2+Python+%E2%80%A2+AWS;%F0%9F%A5%87+Gold+Medalist+%E2%80%A2+Rank+1+%E2%80%A2+CGPA+9.72+%E2%80%A2+CHARUSAT" alt="Typing intro"/>
 </a>
 
 <p>
@@ -23,7 +23,7 @@
 
 I'm a **Full-Stack & AI Engineer** at a climate-tech startup, where I build an **AI-powered ESG and carbon-accounting platform** end to end: from LLM pipelines that read messy utility bills and invoices, to agents that run real platform operations, to the cloud infrastructure they ship on.
 
-I graduated in **B.Tech Information Technology from CHARUSAT** as the **🥇 Gold Medalist with Rank 1** in my department.
+I graduated in **B.Tech Information Technology from CHARUSAT** as the **🥇 Gold Medalist with Rank 1** in my department, with a **CGPA of 9.72**.
 
 I care about AI that is **useful, verifiable and in production**, not just impressive in a demo.
 
@@ -32,7 +32,7 @@ class Kabir:
     role       = "Full-Stack & AI Engineer"
     focus      = ["Agentic AI", "LLM apps", "Document AI", "RAG", "Cloud platforms"]
     building   = "AI-powered ESG & carbon-accounting SaaS"
-    education  = "B.Tech IT, CHARUSAT — 🥇 Gold Medalist, Rank 1"
+    education  = "B.Tech IT, CHARUSAT — 🥇 Gold Medalist, Rank 1, CGPA 9.72"
     research   = ["Healthcare digitisation (ICTCS '24)", "OSINT for law enforcement (SmartCom '25)"]
     motto      = "Ship it, measure it, make it better."
 ```
@@ -136,6 +136,7 @@ class Kabir:
 
 <img src="https://img.shields.io/badge/%F0%9F%A5%87_Gold_Medalist-B.Tech_IT%2C_CHARUSAT-F59E0B?style=for-the-badge&labelColor=1f1608"/>
 <img src="https://img.shields.io/badge/%F0%9F%8F%85_Rank-1st_in_Department-F59E0B?style=for-the-badge&labelColor=1f1608"/>
+<img src="https://img.shields.io/badge/CGPA-9.72-F59E0B?style=for-the-badge&labelColor=1f1608"/>
 <br/>
 <img src="https://img.shields.io/badge/Research-2_Conference_Papers-60A5FA?style=for-the-badge&labelColor=0b1020"/>
 <img src="https://img.shields.io/badge/Technical_Coordinator-IT_Dept%2C_CHARUSAT-5EEAD4?style=for-the-badge&labelColor=0b1020"/>
@@ -153,70 +154,91 @@ class Kabir:
 
 | | Role | Where | When |
 |:-:|---|---|---|
-| 🤖 | **Full-Stack & AI Engineer** — LLM document pipelines, agentic workflows, Next.js product, AWS platform and releases | Climate-tech startup (ESG & carbon accounting) | 2025 – Present |
+| 🤖 | **Full-Stack & AI Engineer** — LLM document pipelines, agentic workflows, Next.js product, AWS platform and releases | Climate-tech startup (ESG & carbon accounting) | 1 Aug 2025 – Present |
 | 🎓 | **Undergraduate Fellow** — led the official CSPIT website (3,000+ users) and 4+ department sites; 35% faster page loads | CHARUSAT University, Anand | 2024 – 2025 |
 | 💻 | **Frontend Developer Intern** — 5+ reusable React + Tailwind modules; 30% better mobile usability | Encrypted Infoweb, Rajkot | May – Jun 2024 |
 
 ---
 
-## 🚀 Featured projects
+## 🚀 What I've built at work
+
+<sub>Production systems I built and run as a Full-Stack & AI Engineer. Names and client details are left out; the stack and architecture are real.</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚖️ [JurisAI](https://github.com/Kabir0809/JurisAI)
-NLP system that reads an FIR (police report) and predicts the relevant IPC sections with **85%+ accuracy**. Flask API, React UI, shipped in Docker.
+### 🧠 Multi-agent analyst assistant
+A chat assistant that answers questions about sustainability data. A **supervisor agent** sends each question to the right **ReAct sub-agent** (data lookup, peer benchmarking, document extraction) and combines their answers.
 
-`Python` `NLP` `scikit-learn` `Flask` `React` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌿 ESG data extraction
-LLM pipeline that turns sustainability reports and utility bills into structured, validated ESG metrics, ready for carbon accounting.
-
-`LLMs` `LlamaParse` `Pydantic` `Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏛️ CivicBridge
-Citizen governance platform with **AI policy summaries** and a chatbot. Cut average policy reading time by **60%**.
-
-`LLMs` `Flask` `MERN`
+**Architecture:** supervisor → specialist agents → tools → shared state<br/>
+`LangGraph` `LangChain` `OpenAI` `Gemini` `FastAPI` `Pydantic`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎮 [AirSync](https://github.com/Kabir0809/AirSync)
-Real-time **hand-gesture game control** with computer vision: low latency and **85%+** gesture accuracy.
+### 📄 Document AI pipeline
+Turns uploaded **PDF bills, invoices and reports** (scanned, multi-page or covering several months) into validated, structured records. People review and approve every record before it is saved.
 
-`Python` `OpenCV` `MediaPipe`
+**Architecture:** parse → LLM extraction against a JSON schema → validation → human review → save<br/>
+`LlamaParse` `OpenAI structured outputs` `Pydantic` `Python` `Next.js`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏫 [University CMS](https://github.com/Kabir0809/university-cms)
-Content platform behind the university department websites.
+### 📚 RAG report generator
+Builds long-form sustainability reports from company data and source documents, using **retrieval-augmented generation**. Reports are generated in the background and exported as PDFs.
 
-`TypeScript` `React` `Node.js`
+**Architecture:** ingest → chunk + embed → vector search → grounded generation → PDF<br/>
+`LlamaIndex` `Qdrant` `Embeddings` `Redis` `React-PDF`
 
 </td>
 <td width="50%" valign="top">
 
-### 🤝 Agent skills for operations
-Reusable **Claude Code / Codex skills** that let coding agents onboard customers, create data records, write standups and run release checks safely.
+### 🛠️ Agent gateway & coding-agent skills
+Lets **AI coding agents operate a live SaaS platform safely**. A gateway exposes a typed contract of allowed actions. Reusable **skills** guide Claude Code and Codex through onboarding customers, entering data, QA and release checks.
 
-`Agents` `MCP` `Claude Code` `Codex`
+**Architecture:** agent → skill → contract-checked gateway → platform API, with audit trail and human sign-off<br/>
+`Claude Code` `Codex` `MCP` `AWS Lambda` `JSON Schema`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Multi-environment cloud platform
+**Infrastructure as code** for QA, sandbox and production: containerised services, a security baseline, observability, alerts posted to Slack, and an overnight shutdown for non-production environments to save cost.
+
+**Architecture:** CDK stacks → ECS Fargate services behind ALB + WAF → Redis, Postgres, S3 → CloudWatch alarms → Slack<br/>
+`AWS CDK` `ECS Fargate` `WAF` `CloudWatch` `GitHub Actions` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔔 Workflow, notifications & access control
+A reminder and notification engine for data-collection workflows: in-app notifications, email and PDF summaries, with monitoring. Sign-in is handled by SSO, and **fine-grained permissions** cover organisations, roles and sites.
+
+**Architecture:** scheduled jobs → event streams → notification service → in-app + email<br/>
+`Strapi` `NestJS` `Novu` `AWS SES` `Keycloak` `OpenFGA`
 
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>🎓 Personal & university projects</b></summary>
+<br/>
+
+| Project | What it does | Stack |
+|---|---|---|
+| ⚖️ [**JurisAI**](https://github.com/Kabir0809/JurisAI) | Predicts IPC sections from FIR text with **85%+ accuracy** | Python · NLP · scikit-learn · Flask · React · Docker |
+| 🎮 [**AirSync**](https://github.com/Kabir0809/AirSync) | Real-time hand-gesture game control, **85%+** gesture accuracy | Python · OpenCV · MediaPipe |
+| 🏛️ **CivicBridge** | AI policy summaries + chatbot; **60%** less reading time | LLMs · Flask · MERN |
+| 🏫 [**University CMS**](https://github.com/Kabir0809/university-cms) | Content platform for university department sites | TypeScript · React · Node.js |
+
+</details>
 
 ---
 

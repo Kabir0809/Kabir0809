@@ -87,10 +87,10 @@
     <text class="mono" x="0" y="240" font-size="15" fill="#94a3b8">Agentic AI · LLM apps · Document AI · Cloud platforms</text>
 
     <g transform="translate(0,272)"><g>
-      <rect width="330" height="46" rx="23" fill="#1f1608" stroke="url(#gold)" stroke-width="1.5"/>
+      <rect width="430" height="46" rx="23" fill="#1f1608" stroke="url(#gold)" stroke-width="1.5"/>
       <circle cx="24" cy="23" r="13" fill="url(#gold)"/>
       <text class="sans" x="24" y="28" font-size="13" font-weight="800" fill="#451a03" text-anchor="middle">1</text>
-      <text class="sans" x="48" y="29" font-size="15" font-weight="700" fill="#fde68a">Gold Medalist · Rank 1 · B.Tech IT</text>
+      <text class="sans" x="48" y="29" font-size="15" font-weight="700" fill="#fde68a">Gold Medalist · Rank 1 · CGPA 9.72 · B.Tech IT</text>
     </g></g>
   </g>
 </svg>
