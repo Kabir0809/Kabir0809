@@ -1,142 +1,92 @@
 <div align="center">
 
-# <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&duration=3000&pause=500&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+there!+I'm+Kabir+Mota+%F0%9F%91%8B;Welcome+to+my+Digital+Universe+%F0%9F%8C%8C;AI+%26+ML+Innovator+%F0%9F%A4%96;3rd+Rank+BTech+Student+%F0%9F%8E%93" />
+<img src="./assets/banner.svg" alt="Kabir Mota — Full-Stack & AI Engineer" width="100%"/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" width="500">
+<a href="https://github.com/Kabir0809">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=Building+agentic+AI+that+ships+to+production;LLMs+%E2%80%A2+RAG+%E2%80%A2+Multi-agent+workflows+%E2%80%A2+MCP;Document+AI%3A+PDFs+and+invoices+%E2%86%92+clean+structured+data;Full-stack%3A+Next.js+%E2%80%A2+Node+%E2%80%A2+Python+%E2%80%A2+AWS;%F0%9F%A5%87+Gold+Medalist+%E2%80%A2+Rank+1+%E2%80%A2+B.Tech+IT%2C+CHARUSAT" alt="Typing intro"/>
+</a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=🧠+AI+%26+NLP+Research+Enthusiast;🖥+Full-Stack+Developer;🏆+CGPA+9.66+%7C+3rd+Rank+Achiever;🚀+Technical+Coordinator+%40+CHARUSAT;✨+Building+Intelligent+Solutions;🔥+Open+to+Collaboration+%26+Research" />
+<p>
+  <a href="mailto:kabirmota1234@gmail.com"><img src="https://img.shields.io/badge/Email-kabirmota1234%40gmail.com-0b1020?style=for-the-badge&logo=gmail&logoColor=5EEAD4&labelColor=0b1020" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/kabir-mota"><img src="https://img.shields.io/badge/LinkedIn-kabir--mota-0b1020?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=0b1020" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/kabirmota"><img src="https://img.shields.io/badge/LeetCode-300%2B_solved-0b1020?style=for-the-badge&logo=leetcode&logoColor=FBBF24&labelColor=0b1020" alt="LeetCode"/></a>
+  <a href="https://github.com/Kabir0809/Resume/blob/main/Kabir_Mota_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0b1020?style=for-the-badge&logo=readdotcv&logoColor=C084FC&labelColor=0b1020" alt="Resume"/></a>
 </p>
 
 </div>
 
 ---
 
-<div align="center">
+## 👋 About me
 
-## 🌐 **Connect With Me**
+<img align="right" width="360" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding"/>
 
-<p align="center">
-  <a href="mailto:kabirmota1234@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836" />
-  </a>
-  <a href="https://www.linkedin.com/in/kabir-mota">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" />
-  </a>
-  <a href="https://leetcode.com/kabirmota">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=FFA116" />
-  </a>
-  <a href="https://github.com/Kabir0809">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=100000" />
-  </a>
-  <a href="tel:+919512275388">
-    <img src="https://img.shields.io/badge/Phone-%2B91%209512275388-green?style=for-the-badge&logo=phone&logoColor=white" />
-  </a>
-</p>
+I'm a **Full-Stack & AI Engineer** at a climate-tech startup, where I build an **AI-powered ESG and carbon-accounting platform** end to end: from LLM pipelines that read messy utility bills and invoices, to agents that run real platform operations, to the cloud infrastructure they ship on.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
+I graduated in **B.Tech Information Technology from CHARUSAT** as the **🥇 Gold Medalist with Rank 1** in my department.
 
-</div>
+I care about AI that is **useful, verifiable and in production**, not just impressive in a demo.
+
+```python
+class Kabir:
+    role       = "Full-Stack & AI Engineer"
+    focus      = ["Agentic AI", "LLM apps", "Document AI", "RAG", "Cloud platforms"]
+    building   = "AI-powered ESG & carbon-accounting SaaS"
+    education  = "B.Tech IT, CHARUSAT — 🥇 Gold Medalist, Rank 1"
+    research   = ["Healthcare digitisation (ICTCS '24)", "OSINT for law enforcement (SmartCom '25)"]
+    motto      = "Ship it, measure it, make it better."
+```
+
+<br clear="right"/>
 
 ---
 
-<div align="center">
-
-## 🚀 **About Me**
-
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-</div>
-
-🎓 **Education:** B.Tech Information Technology @ **CHARUSAT** | **CGPA: 9.66** | **3rd Rank**  
-💼 **Current Role:** Undergraduate Fellow @ **CHARUSAT University**  
-🏢 **Experience:** Frontend Developer Intern @ **Encrypted Infoweb**  
-🏆 **LeetCode:** **300+** problems solved | Global Rank: **~304K**  
-🥇 **Recognition:** **Technical Coordinator** of IT Department, CHARUSAT  
-💡 **Specialization:** AI/ML, NLP, Computer Vision, Full-Stack Development  
-📚 **Research:** Published papers on **Healthcare Digitization** & **OSINT in Law Enforcement**  
-🎯 **Achievements:** **Top 75** teams @ ODOO x CHARUSAT Hackathon  
-
-<br clear="both"/>
-
----
+## 🤖 Agentic AI & LLM engineering
 
 <div align="center">
-
-## 🌟 **Featured Projects & Research**
-
-<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
-
+  <img src="./assets/agent-loop.svg" alt="Agent loop: Goal, Plan, Act, Retrieve, Verify, Ship" width="100%"/>
 </div>
 
-<table align="center">
+<table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚖️ **JurisAI - AI-Based FIR Classification**
-[![Repo](https://img.shields.io/badge/GitHub-Repository-blue?style=flat-square&logo=github)](https://github.com/Kabir0809/JurisAI)
-
-**Tech Stack:** Python | Random Forest | Flask | NLP | Docker | React
-
-Revolutionary NLP-based FIR classification system for law enforcement, featuring intelligent IPC section prediction with **85%+ accuracy**.
-
-**🎯 Key Achievements:**
-- **85%+ accuracy** in legal text classification
-- Real-time Flask API integration
-- Docker containerization for deployment
-- React-based visualization dashboard
+### 🧠 Agents & orchestration
+- **Multi-agent workflows** with tool calling, planning and retries
+- **MCP (Model Context Protocol)** servers and tools that connect agents to real systems
+- **OpenAI Agents SDK**, **Vercel AI SDK**, **LangGraph**, **LangChain**
+- **Coding agents in production**: Claude Code and Codex with custom **skills, sub-agents and hooks** that onboard customers, enter data and run releases
+- **Human-in-the-loop** design: agents draft, people approve
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎮 **AirSync - Gesture-Controlled Gaming**
-[![Repo](https://img.shields.io/badge/GitHub-Repository-green?style=flat-square&logo=github)](https://github.com/Kabir0809/AirSync)
-
-**Tech Stack:** Python | OpenCV | MediaPipe | Computer Vision
-
-Cutting-edge contactless gaming control system using advanced computer vision and gesture recognition technology.
-
-**🎯 Key Features:**
-- **85%+ gesture detection accuracy**
-- Low-latency real-time performance
-- MediaPipe integration
-- Contactless gaming experience
+### 📄 LLM apps & Document AI
+- **Document AI**: PDFs, scanned bills and invoices → validated structured records
+- **Structured outputs** with Pydantic and JSON schemas, field-level validation
+- **RAG**: LlamaIndex, LlamaParse, embeddings, vector search (**Qdrant**)
+- **Prompt engineering & evals**: test sets, regression checks, guardrails
+- Models: **GPT**, **Claude**, **Gemini**, open models via Hugging Face
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏛️ **CivicBridge - Smart Governance Platform**
-[![Repo](https://img.shields.io/badge/GitHub-Repository-purple?style=flat-square&logo=github)](https://github.com/Kabir0809/CivicBridge)
-
-**Tech Stack:** Flask | MERN Stack | AI Integration | NLP
-
-Next-generation citizen-focused governance platform with AI-powered policy summarization and intelligent chatbot support.
-
-**🎯 Impact Metrics:**
-- **60% reduction** in policy reading time
-- AI-powered document summarization
-- Streamlined public service access
-- Integrated chatbot assistance
+### 🌐 Full-stack product
+- **Next.js / React** apps with dashboards, PDF reports and real-time notifications
+- **Node.js** services on **Strapi** and **NestJS**, **Python** services on **FastAPI** and **Flask**
+- Auth & access: **Keycloak** (SSO) and **OpenFGA** (fine-grained permissions)
+- **Playwright** end-to-end tests, plus AI-narrated product demo videos
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏥 **Doc App - Healthcare Digitization**
-[![Publication](https://img.shields.io/badge/Research-Published-orange?style=flat-square&logo=researchgate)](https://github.com/Kabir0809)
-
-**Presented at:** ICTCS, Jaipur | December 2024
-
-**Research Focus:** Healthcare appointment system digitization
-
-Revolutionary healthcare appointment system addressing efficiency and accessibility challenges in medical services.
-
-**🎯 Research Impact:**
-- **40% reduction** in waiting times
-- Improved healthcare accessibility
-- Digitized appointment workflows
-- Published research contribution
+### ☁️ Cloud & platform
+- **AWS**: ECS Fargate, S3, SES, CloudWatch, WAF / ALB, IAM
+- **Infrastructure as code** with **AWS CDK** (TypeScript)
+- **CI/CD** with GitHub Actions: build, deploy, release and rollback
+- Postgres, MongoDB and Redis in production; monitoring and alerting
 
 </td>
 </tr>
@@ -144,185 +94,125 @@ Revolutionary healthcare appointment system addressing efficiency and accessibil
 
 ---
 
-<div align="center">
-
-## 🛠 **Technical Arsenal**
-
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
-
-</div>
-
-### 💻 **Programming Languages**
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-</p>
-
-### 🧠 **AI/ML & Data Science**
-<p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
-
-### 🌐 **Web Technologies**
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
-
-### 🗄️ **Databases & Cloud**
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-</p>
-
-### 🔧 **Tools & Platforms**
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Langchain-000000?style=for-the-badge&logo=chainlink&logoColor=white" />
-</p>
-
----
+## 🛠️ Tech stack
 
 <div align="center">
 
-## 📊 **GitHub Analytics**
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,java&theme=dark" alt="Languages"/>
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100">
+**AI / ML**<br/>
+<img src="https://img.shields.io/badge/OpenAI-0b1020?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-0b1020?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
+<img src="https://img.shields.io/badge/Gemini-0b1020?style=for-the-badge&logo=googlegemini&logoColor=8E75B2"/>
+<img src="https://img.shields.io/badge/MCP-0b1020?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-0b1020?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-0b1020?style=for-the-badge&logo=langgraph&logoColor=white"/>
+<img src="https://img.shields.io/badge/LlamaIndex-0b1020?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-0b1020?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
+<img src="https://img.shields.io/badge/Qdrant-0b1020?style=for-the-badge&logo=qdrant&logoColor=DC244C"/>
+<img src="https://img.shields.io/badge/MediaPipe-0b1020?style=for-the-badge&logo=mediapipe&logoColor=0097A7"/>
+<img src="https://img.shields.io/badge/Pandas-0b1020?style=for-the-badge&logo=pandas&logoColor=white"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&theme=dark" alt="ML"/>
 
-</div>
+**Web & backend**<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,nestjs,express,fastapi,flask,tailwind&theme=dark" alt="Web"/>
+<br/>
+<img src="https://img.shields.io/badge/Strapi-0b1020?style=for-the-badge&logo=strapi&logoColor=4945FF"/>
+<img src="https://img.shields.io/badge/Keycloak-0b1020?style=for-the-badge&logo=keycloak&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-0b1020?style=for-the-badge&logo=playwright&logoColor=2EAD33"/>
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kabir0809&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF"/>
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Kabir0809&theme=radical&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF"/>
-</div>
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kabir0809&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kabir0809&theme=react-dark&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-</div>
-
----
-
-<div align="center">
-
-## 🏆 **Achievements & Recognition**
-
-<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="100">
-
-</div>
-
-<div align="center">
-
-### 🎯 **Academic Excellence**
-<img src="https://img.shields.io/badge/CGPA-9.66%20%7C%203rd%20Rank-gold?style=for-the-badge&logo=trophy&logoColor=white" />
-<img src="https://img.shields.io/badge/Consecutive%20Years-3rd%20Rank%20(2022--24)-blue?style=for-the-badge&logo=medal&logoColor=white" />
-<img src="https://img.shields.io/badge/Technical%20Coordinator-IT%20Department-green?style=for-the-badge&logo=leadership&logoColor=white" />
-
-### 💻 **Programming Achievements**
-<img src="https://img.shields.io/badge/LeetCode-300%2B%20Problems-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-<img src="https://img.shields.io/badge/Global%20Rank-304K-blue?style=for-the-badge&logo=codechef&logoColor=white" />
-<img src="https://img.shields.io/badge/Programming%20Contest-10th%20Place%20%2F%20300%2B-purple?style=for-the-badge&logo=trophy&logoColor=white" />
-
-### 🏅 **Competition Success**
-<img src="https://img.shields.io/badge/ODOO%20Hackathon-Top%2075%20Teams-red?style=for-the-badge&logo=trophy&logoColor=white" />
-<img src="https://img.shields.io/badge/Solution%20Challenge-Finalist%202024-yellow?style=for-the-badge&logo=google&logoColor=white" />
+**Data, cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,aws,docker,githubactions,git,linux&theme=dark" alt="Cloud"/>
 
 </div>
 
 ---
 
+## 🏆 Highlights
+
 <div align="center">
 
-## 📜 **Certifications & Learning**
-
-<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385b7423ec.gif" width="100">
-
-</div>
-
-### 🎓 **NPTEL Certifications**
-| Course | Institution | Achievement |
-|--------|-------------|-------------|
-| 🔥 **Introduction to Programming in C** | IIT | **Top 5% Rank** |
-| 📊 **Data Structures and Algorithms using Java** | IIT | ✅ Elite |
-| 🗄️ **Database Management Systems** | IIT | ✅ Elite |
-| 🖥️ **Operating System Fundamentals** | IIT | ✅ Elite |
-| 🔒 **Ethical Hacking** | IIT | ✅ Elite |
-
-### 🤖 **AI/ML Specializations**
-<div align="center">
-
-| Platform | Certification | Status |
-|----------|---------------|--------|
-| **NVIDIA** | Transformer-based NLP | ✅ Certified |
-| **NVIDIA** | Deep Learning Fundamentals | ✅ Certified |
-| **NVIDIA** | Building LLM Applications | ✅ Certified |
-| **DeepLearning.ai** | Supervised Machine Learning | ✅ Certified |
-| **DeepLearning.ai** | Advanced Learning Algorithms | ✅ Certified |
-| **Google Cloud** | Generative AI Introduction | ✅ Certified |
-| **AWS Academy** | Cloud Developing | ✅ Graduate |
+<img src="https://img.shields.io/badge/%F0%9F%A5%87_Gold_Medalist-B.Tech_IT%2C_CHARUSAT-F59E0B?style=for-the-badge&labelColor=1f1608"/>
+<img src="https://img.shields.io/badge/%F0%9F%8F%85_Rank-1st_in_Department-F59E0B?style=for-the-badge&labelColor=1f1608"/>
+<br/>
+<img src="https://img.shields.io/badge/Research-2_Conference_Papers-60A5FA?style=for-the-badge&labelColor=0b1020"/>
+<img src="https://img.shields.io/badge/Technical_Coordinator-IT_Dept%2C_CHARUSAT-5EEAD4?style=for-the-badge&labelColor=0b1020"/>
+<img src="https://img.shields.io/badge/Coding_Contest-10th_of_300%2B-C084FC?style=for-the-badge&labelColor=0b1020"/>
+<br/>
+<img src="https://img.shields.io/badge/ODOO_%C3%97_CHARUSAT_Hackathon-Top_75_Teams-60A5FA?style=for-the-badge&labelColor=0b1020"/>
+<img src="https://img.shields.io/badge/Solution_Challenge_2024-Finalist-5EEAD4?style=for-the-badge&labelColor=0b1020"/>
+<img src="https://img.shields.io/badge/LeetCode-300%2B_Problems-FBBF24?style=for-the-badge&labelColor=0b1020"/>
 
 </div>
 
 ---
 
-<div align="center">
+## 💼 Experience
 
-## 📚 **Research Publications**
+| | Role | Where | When |
+|:-:|---|---|---|
+| 🤖 | **Full-Stack & AI Engineer** — LLM document pipelines, agentic workflows, Next.js product, AWS platform and releases | Climate-tech startup (ESG & carbon accounting) | 2025 – Present |
+| 🎓 | **Undergraduate Fellow** — led the official CSPIT website (3,000+ users) and 4+ department sites; 35% faster page loads | CHARUSAT University, Anand | 2024 – 2025 |
+| 💻 | **Frontend Developer Intern** — 5+ reusable React + Tailwind modules; 30% better mobile usability | Encrypted Infoweb, Rajkot | May – Jun 2024 |
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+---
 
-</div>
+## 🚀 Featured projects
 
-<table align="center">
+<table>
 <tr>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-### 🏥 **Healthcare Innovation**
-**"Doc App: Doctor Appointment System"**  
-📍 **ICTCS Conference, Jaipur**  
-📅 **December 2024**
+### ⚖️ [JurisAI](https://github.com/Kabir0809/JurisAI)
+NLP system that reads an FIR (police report) and predicts the relevant IPC sections with **85%+ accuracy**. Flask API, React UI, shipped in Docker.
 
-**Research Impact:**
-- **40% reduction** in patient waiting times
-- Enhanced healthcare accessibility
-- Digitized appointment workflows
-- Improved system efficiency
+`Python` `NLP` `scikit-learn` `Flask` `React` `Docker`
 
 </td>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-### 🔍 **Law Enforcement Technology**
-**"Enhancing Law Enforcement with OSINT"**  
-📍 **SmartCom Conference, Pune**  
-📅 **January 2025**
+### 🌿 ESG data extraction
+LLM pipeline that turns sustainability reports and utility bills into structured, validated ESG metrics, ready for carbon accounting.
 
-**Research Focus:**
-- Open-Source Intelligence integration
-- Modern policing strategies
-- Digital investigation workflows
-- Law enforcement efficiency
+`LLMs` `LlamaParse` `Pydantic` `Python`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ CivicBridge
+Citizen governance platform with **AI policy summaries** and a chatbot. Cut average policy reading time by **60%**.
+
+`LLMs` `Flask` `MERN`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 [AirSync](https://github.com/Kabir0809/AirSync)
+Real-time **hand-gesture game control** with computer vision: low latency and **85%+** gesture accuracy.
+
+`Python` `OpenCV` `MediaPipe`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏫 [University CMS](https://github.com/Kabir0809/university-cms)
+Content platform behind the university department websites.
+
+`TypeScript` `React` `Node.js`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤝 Agent skills for operations
+Reusable **Claude Code / Codex skills** that let coding agents onboard customers, create data records, write standups and run release checks safely.
+
+`Agents` `MCP` `Claude Code` `Codex`
 
 </td>
 </tr>
@@ -330,88 +220,40 @@ Revolutionary healthcare appointment system addressing efficiency and accessibil
 
 ---
 
-<div align="center">
+## 📚 Research
 
-## 💼 **Professional Experience**
+| Paper | Venue |
+|---|---|
+| **Doc App: Doctor Appointment System** — digitising hospital appointments; 40% shorter waiting times | ICTCS, Jaipur · Dec 2024 |
+| **Enhancing Law Enforcement with Open-Source Intelligence (OSINT)** — OSINT tools in modern policing and digital investigations | SmartCom, Pune · Jan 2025 |
 
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="100">
+<details>
+<summary><b>📜 Certifications</b></summary>
+<br/>
 
-</div>
+| Provider | Courses |
+|---|---|
+| **NVIDIA** | Transformer-based NLP · Deep Learning Fundamentals · Building LLM Applications with Prompt Engineering |
+| **DeepLearning.AI** | Machine Learning Specialization (Supervised ML, Advanced Learning Algorithms) |
+| **Google Cloud** | Introduction to Generative AI · Cybersecurity track |
+| **AWS Academy** | Cloud Developing (Graduate) |
+| **NPTEL (IIT)** | Programming in C (**Top 5%**) · DSA in Java · DBMS · Operating Systems · Ethical Hacking |
 
-### 🚀 **Current Role: Undergraduate Fellow**
-**CHARUSAT University, Anand** | *August 2024 - Present*
-
-**Key Responsibilities & Achievements:**
-- **Leading development** for the official CSPIT website serving **1,000+ users**
-- **Collaborating on 4+ live department websites** with enhanced functionality
-- **Achieved 35% reduction** in average page load time through UI/UX optimization
-- **Improving accessibility** and user experience across university platforms
-
-### 💻 **Frontend Developer Intern**
-**Encrypted Infoweb, Rajkot** | *May 2024 - June 2024*
-
-**Technical Contributions:**
-- **Built 5+ reusable UI modules** using React.js and Tailwind CSS
-- **Improved mobile usability by 30%** through responsive design implementation
-- **Reduced frontend development time by 20%** via modular design practices
-- **Enhanced code reusability** and maintainability across projects
+</details>
 
 ---
 
-<div align="center">
-
-## 🎯 **Current Focus & Future Goals**
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100">
-
-</div>
-
-<table align="center">
-<tr>
-<td align="center" width="25%">
-
-### 🧠 **AI Research**
-Advancing NLP and computer vision applications for real-world problem solving
-
-</td>
-<td align="center" width="25%">
-
-### 📊 **Data Science**
-Exploring advanced ML algorithms and their applications in various domains
-
-</td>
-<td align="center" width="25%">
-
-### 🌐 **Full-Stack Innovation**
-Building scalable applications with modern architectures and cloud deployment
-
-</td>
-<td align="center" width="25%">
-
-### 📖 **Academic Excellence**
-Maintaining top academic performance while contributing to research publications
-
-</td>
-</tr>
-</table>
-
----
+## 📈 GitHub activity
 
 <div align="center">
 
-## 💡 **Let's Collaborate!**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kabir0809/Kabir0809/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kabir0809/Kabir0809/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Kabir0809/Kabir0809/output/github-snake-dark.svg" width="100%"/>
+</picture>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
-
-### **I'm passionate about working on:**
-🔬 **AI/ML Research Projects**  
-⚖️ **Legal Tech & Civic Solutions**  
-🏥 **Healthcare Technology Innovation**  
-🌐 **Full-Stack Web Applications**  
-📱 **Mobile App Development**  
-🤝 **Open Source Contributions**  
-🏆 **Hackathons & Competitions**  
-📚 **Research Collaborations**  
+<img src="https://komarev.com/ghpvc/?username=Kabir0809&label=Profile+views&color=0b1020&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -419,20 +261,13 @@ Maintaining top academic performance while contributing to research publications
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
+### Let's build something intelligent together
 
-### ⭐ **"Innovation distinguishes between a leader and a follower." - Steve Jobs**
+Open to conversations about **agentic AI**, **LLM products**, **climate tech** and **full-stack engineering**.
 
-<img src="https://komarev.com/ghpvc/?username=Kabir0809&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+<a href="https://www.linkedin.com/in/kabir-mota"><img src="https://img.shields.io/badge/Say_hi_on_LinkedIn-60A5FA?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:kabirmota1234@gmail.com"><img src="https://img.shields.io/badge/Drop_an_email-5EEAD4?style=for-the-badge&logo=gmail&logoColor=0b1020"/></a>
 
-</div>
-
----
-
-<div align="center">
-
-**🌟 Thanks for visiting my profile! Let's connect and build innovative solutions together! 🌟**
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5EEAD4,50:60A5FA,100:C084FC&height=110&section=footer" width="100%"/>
 
 </div>

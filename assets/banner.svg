@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="55%" stop-color="#0f1230"/>
+      <stop offset="100%" stop-color="#1b0b33"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.45">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.12" cy="0.2" r="0.4">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      .edge{stroke:#60a5fa;stroke-opacity:.28;stroke-width:1.4;fill:none}
+      .flow{stroke:#5eead4;stroke-width:2;fill:none;stroke-dasharray:6 120;animation:flow 3.2s linear infinite}
+      .flow.b{stroke:#c084fc;animation-duration:4.1s;animation-delay:-1.3s}
+      .flow.c{stroke:#fbbf24;animation-duration:3.6s;animation-delay:-2.2s}
+      @keyframes flow{from{stroke-dashoffset:126}to{stroke-dashoffset:0}}
+      .node{fill:#0b1020;stroke-width:2}
+      .n1{stroke:#5eead4}.n2{stroke:#60a5fa}.n3{stroke:#c084fc}
+      .pulse{animation:pulse 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .d1{animation-delay:-.4s}.d2{animation-delay:-.9s}.d3{animation-delay:-1.4s}.d4{animation-delay:-1.9s}
+      @keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.25)}}
+      .fade{animation:fade 1.2s ease-out both}
+      .f2{animation-delay:.25s}.f3{animation-delay:.5s}.f4{animation-delay:.75s}
+      @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .sans{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','Fira Code',Menlo,Consolas,monospace}
+    </style>
+  </defs>
+
+  <rect width="1200" height="380" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="380" rx="18" fill="url(#glow)"/>
+  <rect width="1200" height="380" rx="18" fill="url(#glow2)"/>
+
+  <!-- neural / agent graph -->
+  <g transform="translate(760,40)">
+    <path class="edge" d="M40 70 L170 40 M40 70 L170 150 M40 70 L170 250 M40 190 L170 40 M40 190 L170 150 M40 190 L170 250 M40 280 L170 150 M40 280 L170 250 M170 40 L300 95 M170 150 L300 95 M170 150 L300 215 M170 250 L300 215 M170 40 L300 215 M170 250 L300 95 M300 95 L390 155 M300 215 L390 155"/>
+    <path class="flow" d="M40 70 L170 150 L300 95 L390 155"/>
+    <path class="flow b" d="M40 280 L170 250 L300 215 L390 155"/>
+    <path class="flow c" d="M40 190 L170 40 L300 215 L390 155"/>
+    <path class="flow b" d="M40 190 L170 250 L300 95"/>
+
+    <circle class="node n1" cx="40" cy="70" r="10"/><circle class="pulse" cx="40" cy="70" r="4" fill="#5eead4"/>
+    <circle class="node n1" cx="40" cy="190" r="10"/><circle class="pulse d1" cx="40" cy="190" r="4" fill="#5eead4"/>
+    <circle class="node n1" cx="40" cy="280" r="10"/><circle class="pulse d2" cx="40" cy="280" r="4" fill="#5eead4"/>
+    <circle class="node n2" cx="170" cy="40" r="11"/><circle class="pulse d3" cx="170" cy="40" r="4.5" fill="#60a5fa"/>
+    <circle class="node n2" cx="170" cy="150" r="11"/><circle class="pulse d4" cx="170" cy="150" r="4.5" fill="#60a5fa"/>
+    <circle class="node n2" cx="170" cy="250" r="11"/><circle class="pulse d1" cx="170" cy="250" r="4.5" fill="#60a5fa"/>
+    <circle class="node n3" cx="300" cy="95" r="12"/><circle class="pulse d2" cx="300" cy="95" r="5" fill="#c084fc"/>
+    <circle class="node n3" cx="300" cy="215" r="12"/><circle class="pulse d3" cx="300" cy="215" r="5" fill="#c084fc"/>
+    <circle cx="390" cy="155" r="17" fill="#0b1020" stroke="url(#name)" stroke-width="3"/>
+    <circle class="pulse" cx="390" cy="155" r="7" fill="#fbbf24"/>
+
+    <g class="mono" font-size="11" fill="#94a3b8">
+      <text x="16" y="315">input</text>
+      <text x="140" y="315">tools · MCP</text>
+      <text x="270" y="270">reason</text>
+      <text x="362" y="200">act</text>
+    </g>
+  </g>
+
+  <!-- text block -->
+  <g transform="translate(64,0)">
+    <text class="mono" x="0" y="92" font-size="16" fill="#5eead4">~/kabir $ whoami<tspan class="cursor" fill="#5eead4">▍</tspan></text>
+    <text class="sans" x="-3" y="162" font-size="68" font-weight="800" fill="url(#name)" letter-spacing="-1">Kabir Mota</text>
+    <text class="sans" x="0" y="206" font-size="26" font-weight="600" fill="#e2e8f0">Full-Stack &amp; AI Engineer</text>
+    <text class="mono" x="0" y="240" font-size="15" fill="#94a3b8">Agentic AI · LLM apps · Document AI · Cloud platforms</text>
+
+    <g transform="translate(0,272)"><g>
+      <rect width="330" height="46" rx="23" fill="#1f1608" stroke="url(#gold)" stroke-width="1.5"/>
+      <circle cx="24" cy="23" r="13" fill="url(#gold)"/>
+      <text class="sans" x="24" y="28" font-size="13" font-weight="800" fill="#451a03" text-anchor="middle">1</text>
+      <text class="sans" x="48" y="29" font-size="15" font-weight="700" fill="#fde68a">Gold Medalist · Rank 1 · B.Tech IT</text>
+    </g></g>
+  </g>
+</svg>
